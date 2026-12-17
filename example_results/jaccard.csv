@@ -1,0 +1,33 @@
+"modality","comparison_a","comparison_b","jaccard"
+"RNA","T1_vs_C1","T1_vs_C1",1
+"RNA","T1_vs_C1","T2_vs_C2",0.0784671532846715
+"RNA","T1_vs_C1","T3_vs_C3",0.0639097744360902
+"RNA","T1_vs_C1","T4_vs_C4",0.0518518518518519
+"RNA","T2_vs_C2","T1_vs_C1",0.0784671532846715
+"RNA","T2_vs_C2","T2_vs_C2",1
+"RNA","T2_vs_C2","T3_vs_C3",0.0375335120643432
+"RNA","T2_vs_C2","T4_vs_C4",0.0428954423592493
+"RNA","T3_vs_C3","T1_vs_C1",0.0639097744360902
+"RNA","T3_vs_C3","T2_vs_C2",0.0375335120643432
+"RNA","T3_vs_C3","T3_vs_C3",1
+"RNA","T3_vs_C3","T4_vs_C4",0.0429799426934097
+"RNA","T4_vs_C4","T1_vs_C1",0.0518518518518519
+"RNA","T4_vs_C4","T2_vs_C2",0.0428954423592493
+"RNA","T4_vs_C4","T3_vs_C3",0.0429799426934097
+"RNA","T4_vs_C4","T4_vs_C4",1
+"Metabolite feature","T1_vs_C1","T1_vs_C1",1
+"Metabolite feature","T1_vs_C1","T2_vs_C2",0.0729613733905579
+"Metabolite feature","T1_vs_C1","T3_vs_C3",0.0753138075313808
+"Metabolite feature","T1_vs_C1","T4_vs_C4",0.050761421319797
+"Metabolite feature","T2_vs_C2","T1_vs_C1",0.0729613733905579
+"Metabolite feature","T2_vs_C2","T2_vs_C2",1
+"Metabolite feature","T2_vs_C2","T3_vs_C3",0.0747126436781609
+"Metabolite feature","T2_vs_C2","T4_vs_C4",0.062015503875969
+"Metabolite feature","T3_vs_C3","T1_vs_C1",0.0753138075313808
+"Metabolite feature","T3_vs_C3","T2_vs_C2",0.0747126436781609
+"Metabolite feature","T3_vs_C3","T3_vs_C3",1
+"Metabolite feature","T3_vs_C3","T4_vs_C4",0.0510948905109489
+"Metabolite feature","T4_vs_C4","T1_vs_C1",0.050761421319797
+"Metabolite feature","T4_vs_C4","T2_vs_C2",0.062015503875969
+"Metabolite feature","T4_vs_C4","T3_vs_C3",0.0510948905109489
+"Metabolite feature","T4_vs_C4","T4_vs_C4",1

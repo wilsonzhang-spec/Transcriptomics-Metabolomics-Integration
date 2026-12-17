@@ -1,0 +1,13 @@
+"modality","comparison","n","strict","up","down","candidate"
+"RNA","T1_vs_C1",3000,385,285,100,385
+"RNA","T2_vs_C2",3000,206,202,4,206
+"RNA","T3_vs_C3",3000,181,83,98,181
+"RNA","T4_vs_C4",3000,183,139,44,183
+"Metabolite feature","T1_vs_C1",1400,160,114,46,225
+"Metabolite feature","T2_vs_C2",1400,90,87,3,179
+"Metabolite feature","T3_vs_C3",1400,97,58,39,152
+"Metabolite feature","T4_vs_C4",1400,47,28,19,111
+"Representative compound","T1_vs_C1",850,127,90,37,170
+"Representative compound","T2_vs_C2",850,65,64,1,130
+"Representative compound","T3_vs_C3",850,86,53,33,120
+"Representative compound","T4_vs_C4",850,36,21,15,79
