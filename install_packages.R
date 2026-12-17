@@ -1,0 +1,5 @@
+if (!requireNamespace("BiocManager", quietly = TRUE))
+  install.packages("BiocManager", repos = "https://cloud.r-project.org")
+if (!requireNamespace("fgsea", quietly = TRUE))
+  BiocManager::install("fgsea", ask = FALSE, update = FALSE)
+stopifnot(requireNamespace("fgsea", quietly = TRUE))
